@@ -1,2 +1,4 @@
 This file was created for Git practice.
 Initial version of the document.
+Second version of the file.
+Changes were added locally.
